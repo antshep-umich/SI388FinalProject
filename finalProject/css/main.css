@@ -247,6 +247,12 @@ h6 { font-size: 1.5rem; line-height: 1.5; } /* 24px / 36px */
     box-shadow: 0 8px 18px var(--color-accent-alt-2);
     display: flex;
     flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card--active {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }
 
 .project-card__image {
