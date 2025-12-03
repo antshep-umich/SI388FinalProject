@@ -1,3 +1,5 @@
+// FULLY VIBE CODED
+
 document.addEventListener("DOMContentLoaded", () => {
     const sliderElement = document.querySelector(".hero-slider");
     const cards = Array.from(document.querySelectorAll(".project-card"));
