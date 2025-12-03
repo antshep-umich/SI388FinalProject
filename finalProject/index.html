@@ -1,0 +1,190 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthology</title>
+    <script src="https://cdn.jsdelivr.net/npm/swiffy-slider@1.6.0/dist/js/swiffy-slider.min.js" crossorigin="anonymous" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/swiffy-slider@1.6.0/dist/css/swiffy-slider.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="swiffy-slider">
+        <ul class="slider-container">
+            <li><img src="img/Screenshot 2025-11-17 at 4.45.43 PM.png" style="max-width: 100%;height: auto;"></li>
+            <li><img src="https://source.unsplash.com/nKAglN6HBH8/1600x900" style="max-width: 100%;height: auto;"></li>
+            <li><img src="https://source.unsplash.com/E9ZwWcMGzj8/1600x900" style="max-width: 100%;height: auto;"></li>
+        </ul>
+
+        <button type="button" class="slider-nav"></button>
+        <button type="button" class="slider-nav slider-nav-next"></button>
+
+        <div class="slider-indicators">
+            <button class="active"></button>
+            <button></button>
+            <button></button>
+        </div>
+    </div>
+This is a test.
+</body>
+<script src="js/main.js"></script>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthology | Portfolio</title>
+
+    <!-- Swiffy Slider -->
+    <script src="https://cdn.jsdelivr.net/npm/swiffy-slider@1.6.0/dist/js/swiffy-slider.min.js" crossorigin="anonymous" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/swiffy-slider@1.6.0/dist/css/swiffy-slider.min.css" rel="stylesheet" crossorigin="anonymous">
+
+    <!-- Fonts & Styles -->
+    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <div class="site-nav__brand">
+                <a href="#top" class="site-nav__logo">Anthology</a>
+            </div>
+            <ul class="site-nav__list">
+                <li class="site-nav__item"><a class="site-nav__link" href="#about">About</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="#projects">Projects</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero" aria-label="Intro">
+            <div class="hero__content">
+                <h1 class="hero__title">Hi, I'm [Your Name]</h1>
+                <p class="hero__subtitle">Designer &amp; developer crafting simple, thoughtful experiences.</p>
+            </div>
+
+            <div class="hero__carousel">
+                <div class="swiffy-slider hero-slider">
+                    <ul class="slider-container">
+                        <li>
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Screenshot of featured work"
+                                class="hero-slider__image"
+                            >
+                        </li>
+                        <li>
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Abstract architecture placeholder"
+                                class="hero-slider__image"
+                            >
+                        </li>
+                        <li>
+                            <img
+                                src="https://placehold.co/600x400"
+                                alt="Cityscape placeholder"
+                                class="hero-slider__image"
+                            >
+                        </li>
+                    </ul>
+
+                    <button type="button" class="slider-nav" aria-label="Previous slide"></button>
+                    <button type="button" class="slider-nav slider-nav-next" aria-label="Next slide"></button>
+
+                    <div class="slider-indicators" aria-label="Select slide">
+                        <button class="active" aria-label="Slide 1"></button>
+                        <button aria-label="Slide 2"></button>
+                        <button aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main id="main-content" class="site-main">
+        <section id="about" class="section section--about">
+            <div class="section__inner">
+                <h2 class="section__title">About</h2>
+                <p class="section__text">
+                    I’m a multidisciplinary creator focused on clean interfaces, simple layouts,
+                    and accessible experiences. This is a brief snapshot of my work and experiments.
+                </p>
+            </div>
+        </section>
+
+        <section id="projects" class="section section--projects" aria-label="Featured projects">
+            <div class="section__inner">
+                <h2 class="section__title">Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img
+                            src="https://source.unsplash.com/random/600x400?interface"
+                            alt="Placeholder interface design"
+                            class="project-card__image"
+                        >
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Interface Study</h3>
+                            <p class="project-card__text">
+                                A minimal UI exploration focusing on typography and spacing.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img
+                            src="https://source.unsplash.com/random/600x400?code"
+                            alt="Placeholder code editor"
+                            class="project-card__image"
+                        >
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Code Canvas</h3>
+                            <p class="project-card__text">
+                                Small collection of interactive front-end micro-experiments.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img
+                            src="https://source.unsplash.com/random/600x400?creative"
+                            alt="Abstract creative concept"
+                            class="project-card__image"
+                        >
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Visual Notes</h3>
+                            <p class="project-card__text">
+                                Quick visual sketches turning ideas into simple layouts.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section--contact">
+            <div class="section__inner">
+                <h2 class="section__title">Contact</h2>
+                <p class="section__text">
+                    Want to connect? Reach out by email or your preferred platform.
+                </p>
+                <div class="contact-list" aria-label="Contact options">
+                    <a class="contact-list__item" href="mailto:you@example.com">you@example.com</a>
+                    <a class="contact-list__item" href="#" aria-label="View my GitHub profile">GitHub</a>
+                    <a class="contact-list__item" href="#" aria-label="View my LinkedIn profile">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="site-footer__text">&copy; <span id="year">2025</span> Anthology. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

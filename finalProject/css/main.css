@@ -1,0 +1,12 @@
+body{
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.hero-slider__image {
+    width: 60%;
+    max-height: 25vh; /* 25% of the page height */
+    object-fit: cover; /* crops vertically while keeping width */
+    object-position: center top; /* center horizontally, clip top/bottom */
+    display: block;
+    margin: 0 auto; /* centers the image container horizontally */
+}
