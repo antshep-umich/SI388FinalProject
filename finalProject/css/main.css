@@ -346,3 +346,32 @@ h6 { font-size: 1.5rem; line-height: 1.5; } /* 24px / 36px */
         padding: 2.25rem 1.25rem;
     }
 }
+
+/* ----------------------------------------------------
+   Reduced Motion: Disable animations & translations
+----------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+
+    /* Remove project card lift animation */
+    .project-card,
+    .project-card--active {
+        transform: none !important;
+        transition: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Disable Swiffy Slider animations */
+    .swiffy-slider,
+    .swiffy-slider .slider-container,
+    .swiffy-slider .slider-nav,
+    .swiffy-slider .slider-indicators button {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    /* Prevent smooth scrolling globally */
+    html {
+        scroll-behavior: auto !important;
+    }
+}
